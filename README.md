@@ -64,4 +64,4 @@ has to clear and how to open a pull request.
 
 Models reach for the same small set of moves, and once you can name them you stop
 shipping them. For the thinking behind it, read
-[Your Name Is Still on It](https://wespomeroy.substack.com/p/your-name-is-still-on-it).
+[Your Name Is Still on It](https://wespomeroy.com/writing/writing-with-ai-in-your-own-voice/).
