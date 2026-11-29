@@ -483,7 +483,7 @@
         "semi-colons"
       ],
       "category": "Confirmed Claudisms",
-      "definition": "- same family as the em dash. Models use it as an all-purpose connector at a rate few people do, joining clauses a human would split, join with a comma, or let stand alone. Split the sentence at the semicolon because two plain sentences read more human than one joined one.",
+      "definition": "- same family as the em dash. Models use it as an all-purpose connector at a rate few people do, joining clauses a human would split, join with a comma, or let stand alone. Split at the semicolon and expect to expand: a clause joined to another rarely makes sense on its own, so give each half what it needs to stand alone.",
       "url": "https://claudisms.ai/#semicolons",
       "display": "Semicolons (;)",
       "level": 2
