@@ -3,8 +3,8 @@
   "description": "A living banlist of the words, phrases, and structural tics that signal AI-generated writing - the ones to flag and scrub before a draft goes out. Free to reuse (CC0).",
   "url": "https://claudisms.ai/",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated": "2026-11-08",
-  "count": 119,
+  "updated": "2026-11-29",
+  "count": 120,
   "terms": [
     {
       "id": "sit-with",
@@ -470,6 +470,22 @@
       "definition": "- banned outright. The em dash itself is the formatting Claudism: models use it as an all-purpose connector at a rate few people do. Use a comma, a colon, parentheses, or a new sentence.",
       "url": "https://claudisms.ai/#em-dashes",
       "display": "Em dashes (—)",
+      "level": 2
+    },
+    {
+      "id": "semicolons",
+      "term": "Semicolons (;)",
+      "aliases": [
+        "Semicolons (;)",
+        "semicolon",
+        "semicolons",
+        "semi-colon",
+        "semi-colons"
+      ],
+      "category": "Confirmed Claudisms",
+      "definition": "- same family as the em dash. Models use it as an all-purpose connector at a rate few people do, joining clauses a human would split, join with a comma, or let stand alone. Split at the semicolon and expect to expand: a clause joined to another rarely makes sense on its own, so give each half what it needs to stand alone.",
+      "url": "https://claudisms.ai/#semicolons",
+      "display": "Semicolons (;)",
       "level": 2
     },
     {
